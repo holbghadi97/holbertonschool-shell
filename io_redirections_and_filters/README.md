@@ -12,3 +12,4 @@ Shell scripts covering I/O redirection, filters, and text processing commands.
 - `9-duplicate_last_line`: Duplicates the last line of `iacta`.
 - `10-no_more_js`: Deletes all regular `.js` files in the current directory and subdirectories.
 - `11-directories`: Counts directories and subdirectories (including hidden ones) excluding `.` and `..`.
+- `12-newest_files`: Displays the 10 newest files in the current directory, sorted from newest to oldest.
