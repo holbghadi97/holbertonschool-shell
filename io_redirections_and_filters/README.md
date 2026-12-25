@@ -13,3 +13,5 @@ Shell scripts covering I/O redirection, filters, and text processing commands.
 - `10-no_more_js`: Deletes all regular `.js` files in the current directory and subdirectories.
 - `11-directories`: Counts directories and subdirectories (including hidden ones) excluding `.` and `..`.
 - `12-newest_files`: Displays the 10 newest files in the current directory, sorted from newest to oldest.
+- `13-unique`: Prints sorted words that appear exactly once from standard input.
+- `14-findthatword`: Displays lines containing `root` from `/etc/passwd`.
